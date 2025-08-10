@@ -9,7 +9,7 @@ function Footer() {
     <Container>
         <Row>
           <Col ClassName='text-center py-3'>
-                <p>ProShoop &copy; {currrentYear}</p>
+                <p>DigiStore &copy; {currrentYear}</p>
           </Col>
         </Row>
     </Container>

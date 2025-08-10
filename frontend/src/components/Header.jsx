@@ -37,8 +37,8 @@ const HeaderComponent = () => {
         <Container>
           <LinkContainer to='/'>
             <Navbar.Brand>
-              <img src={logo} alt="logo" />
-              ProShop
+              <img src={logo} alt="logo" height={50}/>
+              DigiStore
             </Navbar.Brand>
           </LinkContainer>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
